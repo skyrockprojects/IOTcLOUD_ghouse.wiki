@@ -39,7 +39,7 @@ Here we are going to use pn2222, 1n4001 and 100k ~ 270k resistor.
 
 ![basic diagram](https://www.tutorialspoint.com/arduino/images/motor_speed_control.jpg)
 
-
+![](https://cdn-learn.adafruit.com/assets/assets/000/002/346/medium800/learn_arduino_breadboard.jpg?1396782072)
 
 
 
