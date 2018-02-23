@@ -16,7 +16,9 @@ There is a modification to be made – both in hardware and software – to get 
 // convert to microseconds
 ESP.deepSleep(sleepSeconds * 1000000);
 ```
+How about using AVR/sleep.h?
+here is arduino reference [link](https://playground.arduino.cc/Learning/ArduinoSleepCode)
+
+We could try to mix both feature into our greenhouse project.
 
 
-
- 
