@@ -22,5 +22,5 @@
 
 * Need less battery
 
-* Not really established, but OASIS standard(by IBM)
+* Not really established, but OASIS standard(by IBM) [Link](https://www.oasis-open.org/)
 
